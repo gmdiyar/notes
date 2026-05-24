@@ -1,0 +1,16 @@
+{
+  "name": "idkyet",
+  "private": true,
+  "version": "0.0.0",
+  "main": "electron.js",
+  "scripts": {
+    "start": ".\\node_modules\\.bin\\electron ."
+  },
+  "devDependencies": {
+    "electron": "^42.1.0"
+  },
+  "dependencies": {
+    "grapesjs": "^0.22.16",
+    "grapesjs-preset-webpage": "^1.0.3"
+  }
+}
